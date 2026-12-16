@@ -1,3 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+@theme{
+  --color-base:#0D0A1F;
+  --color-link-text:#A78BFA;
+  --color-secondary-text:#B8B2D6;
+  --color-main-text:#EDEAF7;
+  --color-button-main:#7C3AED;
+}
+@layer components{
+  .container-main{
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-24
+  }
+}
+html{
+  scroll-behavior: smooth;
+}
+section{
+  scroll-margin-top: 80px;
+}

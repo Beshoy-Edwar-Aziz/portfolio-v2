@@ -1,0 +1,144 @@
+<header
+  class="fixed bg-transparent inset-x-0 top-0 z-40 border-b transition-colors duration-300"
+  [class]="isScrolled() ? 'border-slate-200 shadow-sm backdrop-blur-lg' : 'border-transparent'"
+>
+  <nav class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    @if (layout === 'home') {
+      <!-- Logo -->
+      <a class="flex items-center text-link-text font-bold text-lg" routerLink="/main/home">
+        Beshoy Edwar Aziz
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="hidden md:flex items-center gap-2">
+        <a
+          routerLink="/"
+          fragment="projects"
+          class="px-4 py-2 text-sm font-semibold cursor-pointer text-link-text rounded-full hover:text-[#C4B5FD]"
+        >
+          Projects
+        </a>
+
+        <a
+          routerLink="/"
+          fragment="skills"
+          class="px-4 py-2 text-sm font-semibold cursor-pointer text-link-text rounded-full hover:text-[#C4B5FD]"
+        >
+          Skills
+        </a>
+        <a
+          class="px-4 py-2 text-sm font-semibold cursor-pointer text-link-text rounded-full hover:text-[#C4B5FD]"
+        >
+          Contact
+        </a>
+      </div>
+    } @else {
+      <a
+        routerLink="/main/home"
+        fragment="projects"
+        class="px-4 py-2 flex items-center justify-center gap-3 text-sm font-semibold cursor-pointer text-link-text rounded-full hover:text-[#C4B5FD]"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M6.75 15.75 3 12m0 0 3.75-3.75M3 12h18"
+          />
+        </svg>
+        Back to portfolio
+      </a>
+    }
+    <!-- Mobile Menu Button -->
+    <button
+      type="button"
+      aria-label="Log out"
+      class="grid size-10 place-items-center rounded-full text-button-main hover:bg-slate-100 md:hidden"
+    >
+      <svg
+        (click)="isMenuOpen.set(!isMenuOpen())"
+        class="h-6 w-6"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+      >
+        <line x1="4" y1="6" x2="20" y2="6" />
+        <line x1="4" y1="12" x2="20" y2="12" />
+        <line x1="4" y1="18" x2="20" y2="18" />
+      </svg>
+    </button>
+  </nav>
+</header>
+@if (isMenuOpen()) {
+  <!-- Mobile Menu -->
+  <div
+    class="fixed inset-0 z-50 bg-transparent p-6 backdrop-blur-lg md:hidden"
+    role="dialog"
+    [class.translate-x-0]="isMenuOpen()"
+    [class.-translate-x-full]="!isMenuOpen()"
+    animate.enter="fade-in"
+    animate.leave="fade-out"
+  >
+    <div class="flex items-center justify-between">
+      <a class="flex items-center text-link-text font-bold text-lg" routerLink="/main/home">
+        Beshoy Edwar Aziz
+      </a>
+      <button
+        class="grid size-10 place-items-center rounded-full text-button-main hover:bg-slate-100"
+        (click)="isMenuOpen.set(false)"
+      >
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mt-8 space-y-1">
+      <li>
+        <a
+          routerLink="/"
+          fragment="projects"
+          (click)="isMenuOpen.set(false)"
+          class="px-4 py-2 text-sm font-semibold cursor-pointer text-link-text rounded-full hover:text-[#C4B5FD]"
+        >
+          Projects
+        </a>
+      </li>
+      <li>
+        <a
+          routerLink="/"
+          fragment="skills"
+          (click)="isMenuOpen.set(false)"
+          class="px-4 py-2 text-sm font-semibold cursor-pointer text-link-text rounded-full hover:text-[#C4B5FD]"
+        >
+          Skills
+        </a>
+      </li>
+      <li>
+        <a
+          class="px-4 py-2 text-sm font-semibold cursor-pointer text-link-text rounded-full hover:text-[#C4B5FD]"
+          (click)="isMenuOpen.set(false)"
+        >
+          Contact
+        </a>
+      </li>
+    </ul>
+    <div class="mt-8 flex flex-col gap-3">
+      <button
+        (click)="isMenuOpen.set(false)"
+        class="rounded-xl border border-slate-300 px-4 py-3 text-center font-semibold bg-button-main text-main-text"
+        routerLink="/auth/login"
+      >
+        Log in
+      </button>
+    </div>
+  </div>
+}

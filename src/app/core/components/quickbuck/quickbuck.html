@@ -1,0 +1,140 @@
+<app-navbar layout="project"></app-navbar>
+<main class="bg-base bg-linear-to-b from-[#1A1338] to-base">
+  <section class="container-main space-y-3">
+    <p class="text-link-text font-bold text-sm">CASE STUDY · PERSONAL PROJECT</p>
+    <h1 class="text-main-text text-5xl font-bold">QuickBuck</h1>
+    <div class="w-1/2">
+      <p class="text-secondary-text text-lg leading-relaxed">
+        A job platform for fresh graduates, built twice: first with .NET and Angular 17, then
+        rebuilt on Node.js with Angular 22
+      </p>
+    </div>
+    <div class="flex gap-3 flex-wrap">
+      @for (q of quickbuckFeatures; track q) {
+        <span
+          class="rounded-full text-sm text-center font-semibold text-secondary-text px-2.5 py-1 bg-[#1E1740] border border-[#3B2F6B]"
+        >
+          {{ q }}
+        </span>
+      }
+    </div>
+    <div class="flex gap-3 items-center flex-wrap">
+      <a
+        href="https://quick-buck-v2.vercel.app/home"
+        target="_blank"
+        class="text-main-text font-semibold px-4 py-1.5 rounded-lg cursor-pointer bg-button-main"
+      >
+        View demo
+      </a>
+      <a
+        href="https://github.com/Beshoy-Edwar-Aziz/QuickBuckV2"
+        target="_blank"
+        class="px-4 py-1.5 rounded-lg bg-transparent text-link-text cursor-pointer border border-[#3B2F6B] hover:text-[#C4B5FD]"
+      >
+        Source code front-end
+      </a>
+      <a
+        href="https://github.com/Beshoy-Edwar-Aziz/QuickBuckV2NodeJSExpress"
+        target="_blank"
+        class="px-4 py-1.5 rounded-lg bg-transparent text-link-text cursor-pointer border border-[#3B2F6B] hover:text-[#C4B5FD]"
+      >
+        Source code back-end
+      </a>
+    </div>
+  </section>
+  <section class="container-main">
+    <div>
+      <img src="/images/quickbuck.png" class="w-auto rounded-xl" alt="QuickBuck" />
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-5">
+      <div class="space-y-3">
+        <h2 class="text-main-text font-bold text-3xl">The problem</h2>
+        <div>
+          <p class="text-secondary-text leading-relaxed">
+            Fresh graduates struggle to find first jobs. I researched the gap, defined personas and
+            mapped the workflows for two roles: job seekers and job providers.
+          </p>
+        </div>
+      </div>
+      <div class="space-y-3">
+        <h2 class="text-main-text font-bold text-3xl">What it does</h2>
+        <ol class="text-secondary-text space-y-2 ps-2">
+          <li
+            class="relative before:content-[''] before:absolute before:w-1 before:h-1 before:rounded-full before:bg-secondary-text before:-left-3 before:top-3"
+          >
+            Apply with a resume and screening questions
+          </li>
+          <li
+            class="relative before:content-[''] before:absolute before:w-1 before:h-1 before:rounded-full before:bg-secondary-text before:-left-3 before:top-3"
+          >
+            Provider dashboard to review applicants
+          </li>
+          <li
+            class="relative before:content-[''] before:absolute before:w-1 before:h-1 before:rounded-full before:bg-secondary-text before:-left-3 before:top-3"
+          >
+            Real-time notifications and status updates
+          </li>
+          <li
+            class="relative before:content-[''] before:absolute before:w-1 before:h-1 before:rounded-full before:bg-secondary-text before:-left-3 before:top-3"
+          >
+            WebSocket chat after an application
+          </li>
+          <li
+            class="relative before:content-[''] before:absolute before:w-1 before:h-1 before:rounded-full before:bg-secondary-text before:-left-3 before:top-3"
+          >
+            Scheduled live video interviews
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="container-main space-y-3">
+    <h2 class="text-main-text font-bold text-3xl">Architecture</h2>
+    <div class="flex gap-3 items-center flex-wrap">
+      @for (q of quickbuckArch; track q) {
+        <span
+          class="rounded-full text-sm text-center font-semibold text-secondary-text px-4 py-2 bg-[#1E1740] border border-[#3B2F6B]"
+        >
+          {{ q }}
+        </span>
+        @if ($index === quickbuckArch.length - 1) {
+        } @else {
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6 text-main-text"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"
+            />
+          </svg>
+        }
+      }
+    </div>
+    <p class="text-secondary-text tracking-tight">
+      WebSocket server for chat and notifications. Hosted on Railway.
+    </p>
+  </section>
+  <section class="container-main space-y-3">
+    <h2 class="text-main-text font-bold text-3xl">Version 1 to version 2</h2>
+    <div class="grid sm:grid-cols-2 grid-cols-1 gap-1">
+      @for(v of version;track v.label) {
+        <div class="rounded-xl border max-w-lg bg-[#17122E] border-[#3B2F6B] px-5 leading-relaxed py-3">
+          <h3 class="text-main-text font-bold">{{ v.label }}</h3>
+          <p class="text-secondary-text text-sm">{{ v.content }}</p>
+        </div>
+      }
+    </div>
+  </section>
+  <section class="container-main">
+    <div class="rounded-xl border  bg-[#17122E] border-[#3B2F6B] px-4 sm:px-6 lg:px-8 leading-relaxed py-10">
+          <h3 class="text-main-text font-bold text-2xl mb-3">Try it in two minutes</h3>
+          <p class="text-secondary-text text-sm">Job seeker: [JobSeeker@demo.com / beshoyEdwar@22] · Job provider: [JobProvider@demo.com / beshoyEdwar@22]</p>
+        </div>
+  </section>
+</main>

@@ -1,0 +1,139 @@
+<main class="bg-base bg-linear-to-b from-[#1A1338] to-base">
+  <section class="container-main">
+    <p class="font-semibold text-link-text">
+      <span class="uppercase">Full stack developer</span>- Cairo,Egypt
+    </p>
+    <div class="max-w-lg mt-2">
+      <h1 class="text-4xl text-white font-bold leading-tight">
+        I build fast Angular apps and the APIs behind them.
+      </h1>
+      <p class="text-secondary-text">
+        Angular first, with Node.js, MongoDB and SQL. I turn real workflows into responsive
+        products, like QuickBuck, a job platform with live chat and video interviews.
+      </p>
+    </div>
+    <div class="flex gap-3 flex-wrap mt-5">
+      <a
+        routerLink="/"
+        fragment="projects"
+        class="text-main-text font-semibold px-4 py-1.5 rounded-lg cursor-pointer bg-button-main"
+      >
+        View projects
+      </a>
+      <a
+        href="/files/Beshoy_Edwar_Aziz_Full_Stack_Developer.pdf"
+        class="px-4 py-1.5 rounded-lg bg-transparent text-link-text cursor-pointer border border-[#3B2F6B] hover:text-[#C4B5FD]"
+      >
+        Download CV
+      </a>
+    </div>
+  </section>
+  <section class="container-main" id="projects">
+    <h2 class="text-main-text font-bold text-4xl">Projects</h2>
+    <div class="grid gap-5 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-5">
+      <article class="rounded-xl bg-[#2A2347] px-2 py-5">
+        <div class="px-2">
+          <img src="/images/quickbuck.png" class="w-auto rounded-xl" alt="quickbuck" />
+        </div>
+        <div class="px-3">
+          <h2 class="text-main-text font-bold pt-3 text-xl">QuickBuck</h2>
+          <p class="text-secondary-text pt-3">
+            Job platform for fresh graduates: resume uploads, screening questions, notifications,
+            WebSocket chat and video interviews.
+          </p>
+          <div class="flex gap-3 flex-wrap mt-3">
+            @for (q of quickbuck; track q) {
+              <span
+                class="rounded-full text-sm font-semibold text-secondary-text px-2 py-0.5 bg-[#1E1740] border border-[#3B2F6B]"
+              >
+                {{ q }}
+              </span>
+            }
+          </div>
+          <a routerLink="/projects/quickbuck" class="text-link-text font-bold underline hover:text-secondary-text">View case study</a>
+        </div>
+      </article>
+      <article class="rounded-xl bg-[#2A2347] px-2 py-5">
+        <div class="px-2">
+          <img src="/images/elevate.png" class="w-auto rounded-xl" alt="elevate" />
+        </div>
+        <div class="px-3">
+          <h2 class="text-main-text font-bold pt-3 text-xl">Elevate Commerce</h2>
+          <p class="text-secondary-text pt-3">
+            E-commerce single-page app built with Angular 21, SSR, Signals and zoneless change
+            detection.
+          </p>
+          <div class="flex gap-3 flex-wrap mt-3">
+            @for (e of elevate; track e) {
+              <span
+                class="rounded-full text-sm font-semibold text-secondary-text px-2 py-0.5 bg-[#1E1740] border border-[#3B2F6B]"
+              >
+                {{ e }}
+              </span>
+            }
+          </div>
+          <a href="https://elevatecommercessr.vercel.app/#/main/home" class="text-link-text font-bold underline hover:text-secondary-text">View live demo</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="container-main space-y-4" id="skills">
+    <h2 class="text-main-text font-bold text-2xl">Skills</h2>
+    <div class="flex gap-5 flex-wrap">
+      <p class="text-main-text font-bold">Front-end</p>
+      <div class="flex gap-3 flex-wrap">
+        @for (f of frontEnd; track f) {
+          <span
+            class="rounded-full text-sm font-semibold text-secondary-text px-2 py-0.5 bg-[#1E1740] border border-[#3B2F6B]"
+          >
+            {{ f }}
+          </span>
+        }
+      </div>
+    </div>
+    <div class="flex gap-5 flex-wrap">
+      <p class="text-main-text font-bold">Back-end</p>
+      <div class="flex gap-3 flex-wrap">
+        @for (b of backEnd; track b) {
+          <span
+            class="rounded-full text-sm font-semibold text-secondary-text px-2 py-0.5 bg-[#1E1740] border border-[#3B2F6B]"
+          >
+            {{ b }}
+          </span>
+        }
+      </div>
+    </div>
+    <div class="flex gap-5 flex-wrap">
+      <p class="text-main-text font-bold">Tools</p>
+      <div class="flex gap-3 flex-wrap">
+        @for (t of tools; track t) {
+          <span
+            class="rounded-full text-sm font-semibold text-secondary-text px-2 py-0.5 bg-[#1E1740] border border-[#3B2F6B]"
+          >
+            {{ t }}
+          </span>
+        }
+      </div>
+    </div>
+  </section>
+  <section class="container-main space-y-2">
+    <h2 class="text-main-text font-bold text-2xl">How this site is built</h2>
+    <p class="text-secondary-text">
+      This site is a project too. Every claim on my CV is something you can inspect here.
+    </p>
+    <div class="grid gap-3 grid-cols-1 sm:grid-cols-4">
+      @for (tech of technologyCards; track tech.label) {
+        <div class="rounded-xl border bg-[#17122E] border-[#3B2F6B] px-5 leading-relaxed py-3">
+          <h3 class="text-main-text font-bold">{{ tech.label }}</h3>
+          <p class="text-secondary-text text-sm">{{ tech.content }}</p>
+        </div>
+      }
+    </div>
+    <a
+      href=""
+      target="_blank"
+      class="text-link-text underline font-semibold transition hover:text-[#C4B5FD]"
+      >View Source on Github</a
+    >
+  </section>
+</main>
