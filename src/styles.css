@@ -7,7 +7,8 @@
   --color-secondary-text:#B8B2D6;
   --color-main-text:#EDEAF7;
   --color-button-main:#7C3AED;
-   --animate-fade-in: fade-in 0.5s ease-out forwards;
+  --animate-fade-in: fade-in 0.5s ease-out forwards;
+  --shadow-card: 0 24px 60px rgba(124, 58, 237, .35);
 
   @keyframes fade-in {
     from {
