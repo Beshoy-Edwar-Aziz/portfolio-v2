@@ -1,13 +1,13 @@
 <main class="bg-base bg-linear-to-b from-[#1A1338] to-base">
-  <section class="container-main">
+  <section class="container-main animate-up">
     <p class="font-semibold text-link-text">
       <span class="uppercase">Full stack developer</span>- Cairo,Egypt
     </p>
-    <div class="max-w-lg mt-2">
-      <h1 class="text-4xl text-white font-bold leading-tight">
-        I build fast Angular apps and the APIs behind them.
+    <div class="max-w-2xl mt-2">
+      <h1 class="text-7xl text-white font-bold tracking-tight">
+        I build fast Angular apps and <span class="bg-linear-to-r from-link-text via-[#F0ABFC] to-button-main bg-clip-text text-transparent">the APIs behind them.</span>
       </h1>
-      <p class="text-secondary-text">
+      <p class="text-secondary-text pt-3">
         Angular first, with Node.js, MongoDB and SQL. I turn real workflows into responsive
         products, like QuickBuck, a job platform with live chat and video interviews.
       </p>
@@ -16,22 +16,22 @@
       <a
         routerLink="/"
         fragment="projects"
-        class="text-main-text font-semibold px-4 py-1.5 rounded-lg cursor-pointer bg-button-main"
+        class="text-main-text font-semibold px-4 py-1.5 rounded-lg cursor-pointer bg-button-main transition hover:-translate-y-1"
       >
         View projects
       </a>
       <a
         href="/files/Beshoy_Edwar_Aziz_Full_Stack_Developer.pdf"
-        class="px-4 py-1.5 rounded-lg bg-transparent text-link-text cursor-pointer border border-[#3B2F6B] hover:text-[#C4B5FD]"
+        class="px-4 py-1.5 rounded-lg bg-transparent text-link-text cursor-pointer border border-[#3B2F6B] hover:text-[#C4B5FD] transition hover:-translate-y-1"
       >
         Download CV
       </a>
     </div>
   </section>
-  <section class="container-main" id="projects">
+  <section class="container-main animate-fade-in [animation-timeline:view()] [animation-range:entry_0%_cover_40%]" id="projects">
     <h2 class="text-main-text font-bold text-4xl">Projects</h2>
-    <div class="grid gap-5 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-5">
-      <article class="rounded-xl bg-[#2A2347] px-2 py-5">
+    <div class="grid gap-5 grid-cols-1 md:grid-cols-2  mt-5">
+      <article class="rounded-xl bg-[#2A2347] px-2 py-5 transition-all hover:-translate-y-2 border hover:border-link-text hover:shadow-xs hover:shadow-link-text">
         <div class="px-2">
           <img src="/images/quickbuck.png" class="w-auto rounded-xl" alt="quickbuck" />
         </div>
@@ -50,10 +50,10 @@
               </span>
             }
           </div>
-          <a routerLink="/projects/quickbuck" class="text-link-text font-bold underline hover:text-secondary-text">View case study</a>
+          <a routerLink="/projects/quickbuck" class="text-link-text font-bold underline block mt-15 hover:text-secondary-text">View case study</a>
         </div>
       </article>
-      <article class="rounded-xl bg-[#2A2347] px-2 py-5">
+      <article class="rounded-xl bg-[#2A2347] px-2 py-5 transition-all hover:-translate-y-2 border hover:border-link-text hover:shadow-xs hover:shadow-link-text">
         <div class="px-2">
           <img src="/images/elevate.png" class="w-auto rounded-xl" alt="elevate" />
         </div>
@@ -72,12 +72,12 @@
               </span>
             }
           </div>
-          <a href="https://elevatecommercessr.vercel.app/#/main/home" target="_blank" class="text-link-text font-bold underline hover:text-secondary-text">View live demo</a>
+          <a routerLink="/projects/elevate" class="text-link-text font-bold underline tracking-wide block mt-15 hover:text-secondary-text">View case study</a>
         </div>
       </article>
     </div>
   </section>
-  <section class="container-main space-y-4" id="skills">
+  <section class="container-main space-y-4 animate-fade-in [animation-timeline:view()] [animation-range:entry_0%_cover_40%]" id="skills">
     <h2 class="text-main-text font-bold text-2xl">Skills</h2>
     <div class="flex gap-5 flex-wrap">
       <p class="text-main-text font-bold">Front-end</p>
@@ -130,7 +130,7 @@
       }
     </div>
     <a
-      href=""
+      href="https://github.com/Beshoy-Edwar-Aziz/portfolio-v2"
       target="_blank"
       class="text-link-text underline font-semibold transition hover:text-[#C4B5FD]"
       >View Source on Github</a

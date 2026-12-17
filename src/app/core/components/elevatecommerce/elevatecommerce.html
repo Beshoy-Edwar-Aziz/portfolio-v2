@@ -1,0 +1,84 @@
+<app-navbar layout="project"></app-navbar>
+<main class="bg-base bg-linear-to-b from-[#1A1338] to-base">
+  <section class="container-main space-y-3">
+    <p class="text-link-text font-bold text-sm">CASE STUDY · PERSONAL PROJECT</p>
+    <h1 class="text-main-text text-5xl font-bold">Elevatecommerce</h1>
+    <div class="w-1/2">
+      <p class="text-secondary-text text-lg leading-relaxed">
+        An e-commerce storefront built to practice modern Angular: server-side rendering, Signals
+        and zoneless change detection.
+      </p>
+    </div>
+    <div class="flex gap-3 flex-wrap">
+      @for (q of elevateStack; track q) {
+        <span
+          class="rounded-full text-sm text-center font-semibold text-secondary-text px-2.5 py-1 bg-[#1E1740] border border-[#3B2F6B]"
+        >
+          {{ q }}
+        </span>
+      }
+    </div>
+    <div class="flex gap-3 items-center flex-wrap">
+      <a
+        href="https://elevatecommercessr.vercel.app/#/main/home"
+        target="_blank"
+        class="text-main-text font-semibold px-4 py-1.5 rounded-lg cursor-pointer bg-button-main"
+      >
+        View demo
+      </a>
+      <a
+        href="https://github.com/Beshoy-Edwar-Aziz/ElevateCommerceSSR"
+        target="_blank"
+        class="px-4 py-1.5 rounded-lg bg-transparent text-link-text cursor-pointer border border-[#3B2F6B] hover:text-[#C4B5FD]"
+      >
+        Source code
+      </a>
+    </div>
+  </section>
+  <section class="container-main">
+    <div>
+      <img src="/images/elevate.png" class="w-auto rounded-xl" alt="Elevatecommerce" />
+    </div>
+
+    <div class="space-y-3 mt-5">
+      <h2 class="text-main-text font-bold text-3xl">About the project</h2>
+      <div>
+        <p class="text-secondary-text leading-relaxed">
+          Customers can browse products and brands, search, add items to a cart and wishlist, and
+          manage a profile with login and logout. The site runs on a public demo API, so I focused
+          on the customer experience. The API has no admin role or product management, so those
+          features are out of scope.
+        </p>
+      </div>
+    </div>
+    <div class="mt-4">
+      <h2 class="text-main-text font-bold text-3xl">What I focused on</h2>
+      <div class="grid sm:grid-cols-3 grid-cols-1 gap-3 mt-3">
+        @for (e of elevateFocus; track e.label) {
+          <div
+            class="rounded-xl border max-w-lg bg-[#17122E] border-[#3B2F6B] px-5 leading-relaxed py-3"
+          >
+            <h3 class="text-main-text font-bold">{{ e.label }}</h3>
+            <p class="text-secondary-text text-sm">{{ e.content }}</p>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="container-main">
+    <div
+      class="rounded-xl border bg-[#17122E] border-[#3B2F6B] px-4 sm:px-6 lg:px-8 leading-relaxed py-10"
+    >
+      <h3 class="text-main-text font-bold text-2xl mb-3">Next project</h3>
+      <div class="flex gap-1 items-center">
+        <p class="text-secondary-text text-sm">
+          QuickBuck: a job platform with live chat and video interviews.
+        </p>
+        <a routerLink="/projects/quickbuck" class="text-link-text underline font-bold"
+          >Read the case study</a
+        >
+      </div>
+    </div>
+  </section>
+</main>
