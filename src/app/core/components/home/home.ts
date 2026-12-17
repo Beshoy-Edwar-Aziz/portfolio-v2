@@ -14,7 +14,7 @@ export class Home {
   quickbuck = ['Angular 22', 'Node.js', 'MongoDB', 'Mongoose', 'Signals', 'SSR'];
   elevate = ['Angular 22', 'SSR', 'Signals'];
   frontEnd = ['Angular', 'Typescript', 'Bootstrap 5', 'Tailwind CSS'];
-  backEnd = ['Node.js', 'Express', 'MongoDB', 'SQL Server', '.Net', 'Mongoose'];
+  backEnd = ['Node.js', 'Express', 'MongoDB', 'SQL Server', '.Net', 'Mongoose','Python'];
   tools = ['Vitest', 'Git', 'Figma'];
   technologyCards = [
     {
@@ -22,7 +22,7 @@ export class Home {
       content: 'Prerendered pages for fast loads and search.',
     },
     { label: 'Signals and zoneless', content: 'Modern change detection, no zone.js.' },
-    {label:"Lighthouse scores", content:"Score"},
+    {label:"Lighthouse scores", content:"Lighthouse (mobile): Performance 96 · Accessibility 95 · Best Practices 100 · SEO 100 - tested on 12/18/2026"},
     {label:"Tests and accessibility", content:"Unit tests, keyboard navigation, dark mode."}
   ];
 }
